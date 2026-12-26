@@ -1,0 +1,14 @@
+{
+  "settings": {
+    "trend": {
+      "days": 100
+    },
+    "momentum": {
+      "months": 6
+    },
+    "mean_reversion": {
+      "drop": 0.04
+    }
+  },
+  "best_strategy": "trend"
+}

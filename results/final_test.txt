@@ -1,0 +1,14 @@
+Final test on held-back years
+2019-01-02 to 2026-12-24
+
+                  Total return  Yearly return  Worst drop  Sharpe  Trades
+Trend                   141.4%          11.7%      -16.6%    0.99      72
+Momentum                134.5%          11.3%      -30.8%    0.71     216
+Mean reversion           17.5%           2.0%      -25.1%    0.24      54
+Buy and hold            232.6%          16.3%      -33.7%    0.88       1
+
+Total return   How much the account grew or shrank over the whole period.
+Yearly return  The steady yearly rate that gives the same total.
+Worst drop     The biggest fall from a high point. Could you have sat through it?
+Sharpe         Return compared to how bumpy the ride was. Higher is better.
+Trades         Number of buy or sell orders. Each one costs money.
